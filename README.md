@@ -1,5 +1,6 @@
+
 <p align="center">
-  <img src="banner.webp" alt="A husky resting beside a campfire under the night sky" width="388">
+  <img src="assets/banner.webp" alt="A husky resting beside a campfire under the night sky" width="388">
 </p>
 
 <h1 align="center">CAMPANION</h1>
@@ -18,6 +19,10 @@
 </p>
 
 <p align="center">
+  ♫ <a href="https://github.com/made-at-oddhours/campanion/releases/download/v1.0.1-demo/CAMPANION-Soundtrack.zip">Download Soundtrack</a> · Optional add-on
+</p>
+
+<p align="center">
   Desktop Chromium browsers · English / ไทย
 </p>
 
@@ -32,17 +37,17 @@ A little companion to help you plan your day, find what you need, and learn at y
 <table>
   <tr>
     <td align="center" width="33%">
-      <a href="dashboard.webp"><img src="dashboard.webp" alt="Tonight dashboard" width="210"></a><br>
+      <a href="assets/dashboard.webp"><img src="assets/dashboard.webp" alt="Tonight dashboard" width="210"></a><br>
       <strong>Tonight</strong><br>
       Daily activities, weekly calendar and world boss reminders.
     </td>
     <td align="center" width="33%">
-      <a href="bosshunt.webp"><img src="bosshunt.webp" alt="Boss Hunt" width="210"></a><br>
+      <a href="assets/bosshunt.webp"><img src="assets/bosshunt.webp" alt="Boss Hunt" width="210"></a><br>
       <strong>Boss Hunt</strong><br>
       Find bosses, maps, elements and seals.
     </td>
     <td align="center" width="33%">
-      <a href="mypack.webp"><img src="mypack.webp" alt="My Pack equipment planner" width="210"></a><br>
+      <a href="assets/mypack.webp"><img src="assets/mypack.webp" alt="My Pack equipment planner" width="210"></a><br>
       <strong>My Pack</strong><br>
       Organize wishlists, equipment goals and personal notes.
     </td>
@@ -54,12 +59,12 @@ A little companion to help you plan your day, find what you need, and learn at y
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="loothunt.webp"><img src="loothunt.webp" alt="Loot Hunt item and rune browser" width="225"></a><br>
+      <a href="assets/loothunt.webp"><img src="assets/loothunt.webp" alt="Loot Hunt item and rune browser" width="225"></a><br>
       <strong>Loot Hunt</strong><br>
       Discover equipment, runes, monsters and more.
     </td>
     <td align="center" width="50%">
-      <a href="guide.webp"><img src="guide.webp" alt="Interactive keyboard and game guide" width="225"></a><br>
+      <a href="assets/guide.webp"><img src="assets/guide.webp" alt="Interactive keyboard and game guide" width="225"></a><br>
       <strong>Interactive Guide</strong><br>
       Learn controls and game systems at your own pace.
     </td>
@@ -71,12 +76,12 @@ A little companion to help you plan your day, find what you need, and learn at y
 <table>
   <tr>
     <td align="center" width="50%">
-      <a href="elementlab.webp"><img src="elementlab.webp" alt="Element Lab reaction simulator" width="225"></a><br>
+      <a href="assets/elementlab.webp"><img src="assets/elementlab.webp" alt="Element Lab reaction simulator" width="225"></a><br>
       <strong>Element Lab</strong><br>
       Explore elemental reactions through interactive experiments.
     </td>
     <td align="center" width="50%">
-      <a href="forge.webp"><img src="forge.webp" alt="Forge enhancement simulator" width="225"></a><br>
+      <a href="assets/forge.webp"><img src="assets/forge.webp" alt="Forge enhancement simulator" width="225"></a><br>
       <strong>Forge Simulator</strong><br>
       Experiment with enhancement odds without spending in-game gold.
     </td>
@@ -88,7 +93,7 @@ Life Skills, Community Meta and news are also available inside CAMPANION.
 ### A little companion
 
 <p align="center">
-  <img src="petmode.webp" alt="Husky sleeping in Pet Mode, then standing up for a world boss alert" width="356">
+  <img src="assets/petmode.webp" alt="Husky sleeping in Pet Mode, then standing up for a world boss alert" width="356">
 </p>
 
 <p align="center">
@@ -101,11 +106,26 @@ Life Skills, Community Meta and news are also available inside CAMPANION.
 ## Getting started
 
 1. Download the <a href="https://github.com/made-at-oddhours/campanion/releases/download/v1.0.1-demo/CAMPANION-v1.0.1-DEMO.zip">DEMO ZIP</a> and extract it.
-2. Follow the instructions in <code>INSTALL-TH.txt</code> for your browser.
+2. Follow the instructions in <code>INSTALL.txt</code> for your browser.
 3. Load the <code>campanion</code> folder as an unpacked extension.
 4. Open CAMPANION and enter camp.
 
 The ZIP includes Thai and English instructions for Chrome, Edge, Opera GX, Brave, Vivaldi and other compatible desktop Chromium browsers. Compatibility is not yet verified across every browser.
+
+---
+
+## A little music for your camp.
+
+**2.24 AM** by **261.63 Hz** (Hooman-made)
+
+CAMPANION Original Soundtrack.<br>
+Music for quiet nights at camp.
+
+[↓ Download Soundtrack](https://github.com/made-at-oddhours/campanion/releases/download/v1.0.1-demo/CAMPANION-Soundtrack.zip)
+
+*Optional add-on · Requires CAMPANION v1.0.1 DEMO*
+
+---
 
 ## Credits
 
@@ -118,7 +138,7 @@ CAMPANION is not an official Night Camp extension. World boss reminders use an i
 <h2 align="center">About the creator</h2>
 
 <p align="center">
-  <img src="creator.webp" alt="The little husky of made at odd hours" width="100">
+  <img src="assets/creator.gif" alt="The little husky of made at odd hours" width="100">
 </p>
 
 <h3 align="center">made at odd hours.</h3>
